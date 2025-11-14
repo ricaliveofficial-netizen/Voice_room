@@ -87,10 +87,8 @@
       document.getElementById("joinContainer").style.display = "none";
       document.getElementById("roomContainer").style.display = "block";
 
-      // Generate a random user ID
       const userID = "user_" + Math.floor(Math.random() * 10000);
 
-      // Create Kit Token
       const kitToken = ZegoUIKitPrebuilt.generateKitTokenForTest(
         appID,
         serverSecret,
@@ -104,7 +102,7 @@
       zp.joinRoom({
         container: document.querySelector("#roomContainer"),
         scenario: {
-          mode: ZegoUIKitPrebuilt.GroupCall, // voice group mode
+          mode: ZegoUIKitPrebuilt.VoiceCall,   // ✔ CORRECT MODE
         },
         showScreenSharingButton: false,
         showTurnOffCameraButton: false,
